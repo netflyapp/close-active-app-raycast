@@ -10,4 +10,5 @@ Wszystkie znaczące zmiany w projekcie będą dokumentowane w tym pliku.
 - LICENSE (MIT)
 - .gitignore dla macOS
 - Dokumentacja projektu
+- Publikacja repozytorium na GitHub jako open source
 
